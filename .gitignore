@@ -35,3 +35,21 @@ data/
 .work/
 .vs/
 vcpkg_installed/
+
+# Only these reviewed Duel Academy samples belong in Git.
+!/saves/10608.sav
+!/saves/10714.sav
+!/saves/10714_legal.sav
+!/saves/9943.sav
+!/saves/baseline.sav
+!/saves/gameshark/10608.sps
+!/saves/gameshark/10714.sps
+!/saves/gameshark/9943.sps
+!/saves/mut_alexis.sav
+!/saves/mut_bastion.sav
+!/saves/mut_chazz.sav
+!/saves/mut_jaden.sav
+!/saves/mut_kaiba.sav
+!/saves/mut_syrus.sav
+!/saves/mut_yugi.sav
+!/saves/mut_zane.sav
